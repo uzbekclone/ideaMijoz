@@ -21,7 +21,7 @@ const BestSellers = () => {
     const fetchProducts = async () => {
       try {
         setLoading(true);
-        const res = await axios.get(PRODUCTS_URL);
+        const res = await axios.get('https://6a9a9cf99a7ec1b817d26ad9.mockapi.io/products');
         setProducts(res.data);
       } catch (err) {
         console.error(err);
@@ -37,7 +37,7 @@ const BestSellers = () => {
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const res = await axios.get(CATEGORIES_URL);
+        const res = await axios.get('https://6a9a9cf99a7ec1b817d26ad9.mockapi.io/categories');
         setCategories([{ id: 'all', name: 'Barchasi' }, ...res.data]);
       } catch (err) {
         console.error(err);

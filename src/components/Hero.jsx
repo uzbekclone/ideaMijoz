@@ -27,7 +27,7 @@ function Hero() {
             loop={true}
             className="h-[250px] md:h-[400px] w-full"
           >
-            {[banner1, banner2, banner3, banner4].map((banner, index) => (
+            {[banner1, banner2, side2, banner4].map((banner, index) => (
               <SwiperSlide key={index}>
                 <img
                   src={banner}

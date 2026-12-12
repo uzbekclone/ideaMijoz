@@ -11,7 +11,7 @@ const Navbar = () => {
       <div className="max-w-[1400px] mx-auto px-4 py-3 flex items-center gap-4">
         {/* Logo */}
         <Link to="/" className="text-2xl font-bold text-pink-600 shrink-0">
-          idea
+          Fikr
         </Link>
 
         {/* Katalog tugmasi */}
@@ -63,4 +63,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default NavBar;
